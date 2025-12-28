@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Rama ♥ Seetha | Wedding Invitation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;500&display=swap"
+    rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="assets/audio/bgm.mp3" type="audio/mp3">
+  </audio>
+  <section class="hero-slider">
+    <div class="slide active" style="background-image:url('assets/hero.png')"></div>
+    <div class="slide" style="background-image:url('assets/gallery1.png')"></div>
+    <div class="slide" style="background-image:url('assets/galler2.png')"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content" data-aos="zoom-in">
+      <h1>Rama</h1>
+      <span class="heart">♥</span>
+      <h1>Seetha</h1>
+      <p class="subtitle">Together with their families</p>
+      <h3>20 Apr 2026</h3>
+      <p class="blessing-text">Request the honour of your gracious presence & blessings</p>
+    </div>
+  </section>
+
+
+  <!-- COUPLE -->
+  <section class="couple">
+    <div class="person" data-aos="fade-right">
+      <img src="assets/groom1.png">
+      <h2>Sri Rama</h2>
+      <p>S/o Dhasarath</p>
+    </div>
+    <div class="person" data-aos="fade-left">
+      <img src="assets/groom.png">
+      <h2>Seetha</h2>
+      <p>D/o Janaka</p>
+    </div>
+  </section>
+  <section class="rotate-family-wrapper">
+    <h2 data-aos="fade-up">Family Details</h2>
+
+    <div class="family-flex">
+
+      <!-- GROOM FAMILY -->
+      <div class="rotate-family" data-aos="fade-right">
+        <h3>Groom Family</h3>
+
+        <div class="circle-container">
+          <div class="circle" data-circle="groom">
+
+            <div class="face active">
+              <img src="assets/groom1.png">
+              <h4>Rama</h4>
+              <p>MCA</p>
+              <p>Software Engineer</p>
+            </div>
+
+            <div class="face">
+              <img src="assets/grrom_father.png">
+              <h4>Dhasarath Maharaj</h4>
+              <p>Village: Ayodhya</p>
+            </div>
+
+            <div class="face">
+              <img src="assets/grrom_mother.png">
+              <h4>Smt. Kousalya</h4>
+            </div>
+
+          </div>
+        </div>
+
+        <button class="rotate-btn" onclick="rotateCircle('groom')">
+          View Next
+        </button>
+      </div>
+
+      <!-- BRIDE FAMILY -->
+      <div class="rotate-family" data-aos="fade-left">
+        <h3>Bride Family</h3>
+
+        <div class="circle-container">
+          <div class="circle" data-circle="bride">
+
+            <div class="face active">
+              <img src="assets/groom.png">
+              <h4>Seetha</h4>
+              <p>M.Sc – Mathematics</p>
+              <p>Lecturer</p>
+            </div>
+
+            <div class="face">
+              <img src="assets/bride-father.png">
+              <h4>Janaka Maharaj</h4>
+              <p>Village: Mithila</p>
+            </div>
+
+            <div class="face">
+              <img src="assets/bride-mother.png">
+              <h4>Sunayana</h4>
+            </div>
+
+          </div>
+        </div>
+
+        <button class="rotate-btn" onclick="rotateCircle('bride')">
+          View Next
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- EVENTS -->
+  <section class="events">
+    <h2 data-aos="fade-up">Wedding Events</h2>
+    <div class="event-cards">
+      <div class="card" data-aos="flip-left">
+        <h3>Muhurtham</h3>
+        <p>20 Apr 2026</p>
+        <p>10:30 AM</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <h3>Reception</h3>
+        <p>21 Apr 2026</p>
+        <p>7:00 PM</p>
+      </div>
+    </div>
+  </section>
+<section class="video-section" data-aos="zoom-in">
+  <div class="video-overlay"></div>
+
+  <video autoplay muted loop playsinline>
+    <source src="assets/video.mp4" type="video/mp4">
+  </video>
+
+  <!-- Loader -->
+  <div class="video-loader">
+    <div class="loader-heart"></div>
+    <p>Loading Love Moments...</p>
+  </div>
+
+  <!-- Floating hearts -->
+  <div class="hearts-container"></div>
+</section>
+
+
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <h2 data-aos="fade-up">Wedding Gallery</h2>
+    <div class="grid">
+      <img src="assets/gallery1.png" data-aos="zoom-in">
+      <img src="assets/grrom.png" data-aos="zoom-in">
+      <img src="assets/bride.png" data-aos="zoom-in">
+      <img src="assets/galler2.png" data-aos="zoom-in">
+      <img src="assets/groom1.png" data-aos="zoom-in">
+      <img src="assets/grrom.png" data-aos="zoom-in">
+      <img src="assets/bride.png" data-aos="zoom-in">
+      <img src="assets/grrom.png" data-aos="zoom-in">
+      <img src="assets/bride.png" data-aos="zoom-in">
+      <img src="assets/galler2.png" data-aos="zoom-in">
+      <img src="assets/gallery3.png" data-aos="zoom-in">
+    </div>
+  </section>
+
+  <section class="love-story">
+    <h2 data-aos="fade-up">Our Love Story</h2>
+
+    <div class="story">
+      <p data-aos="fade-right">
+        From a simple first meeting to countless shared smiles,
+        our journey has been filled with love, respect, and togetherness.
+      </p>
+
+      <p data-aos="fade-left">
+        With the blessings of our families, we step into a new chapter
+        of life, promising to walk hand in hand forever.
+      </p>
+    </div>
+  </section>
+  <section class="quotes">
+    <div class="quote-card" data-aos="zoom-in">
+      <p>
+        “Two souls, one heart, joined together by love and divine blessings.”
+      </p>
+    </div>
+
+    <div class="quote-card" data-aos="zoom-in">
+      <p>
+        “Your presence and blessings mean the world to us as we begin this journey.”
+      </p>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="location" data-aos="fade-up">
+    <h2>Wedding Venue</h2>
+    <p>Sri Venkateswara Kalyana Mandapam, Tirupati</p>
+    <a href="https://maps.google.com" target="_blank">View on Google Maps</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Scan QR & Join Our Wedding Celebration</p>
+  </footer>
+  <div class="hearts-container"></div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
